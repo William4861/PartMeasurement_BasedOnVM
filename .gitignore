@@ -1,0 +1,59 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.csproj.user
+*.sln.docstates
+
+# Build
+*.exe
+*.dll
+*.pdb
+!src/**/bin/**/*
+src/PartMeasurement/bin/
+src/PartMeasurement/obj/
+
+# VM Runtime
+VM*.dll
+Apps.*.dll
+!*.csproj
+*.sol.bak
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# NuGet
+packages/
+*.nupkg
+NuGet.exe
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.temp
+~$*
+
+# Samples (binary VM files)
+samples/*.sol
+!samples/.gitkeep
+
+# Screenshots / docs
+docs/screenshots/*.png
+!docs/screenshots/.gitkeep
